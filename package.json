@@ -1,0 +1,25 @@
+{
+  "name": "plastic-annotate",
+  "displayName": "Plastic Annotate",
+  "description": "Show Plastic SCM annotate info in the VS Code gutter.",
+  "version": "0.0.1",
+  "publisher": "yourname",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "activationEvents": [
+    "onLanguage:plaintext",
+    "onLanguage:csharp",
+    "onCommand:plasticAnnotate.refresh"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "plasticAnnotate.refresh",
+        "title": "Refresh Plastic Annotate"
+      }
+    ]
+  },
+  "dependencies": {}
+}
